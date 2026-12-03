@@ -1,0 +1,52 @@
+# Dependências e builds
+/node_modules
+/vendor
+/public/build
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+
+# Ambientes, segredos e chaves
+.env
+.env.backup
+.env.production
+/auth.json
+/storage/*.key
+
+# Logs, caches e arquivos temporários de runtime/testes
+*.log
+.phpunit.result.cache
+/.phpunit.cache
+/storage/pail
+/storage/app/private/*
+!/storage/app/private/.gitignore
+
+# Dados operacionais legados / sensíveis (LGPD)
+/planilhas/
+
+# Artefatos locais de desenvolvimento, protótipos e documentos auxiliares do TCC
+/.agents/
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.vscode
+/.zed
+/AGENTS.md
+/CLAUDE.md
+/REGRAS.md
+/DOSSIE_TCC_SISTEMA.md
+/RotaEscolar – Entrar.html
+/docs/
+/figuras/
+/scratch/
+/public/videos/
+/public/gtem-img.png
+
+# Ferramentas locais e sistema operacional
+.DS_Store
+.phpactor.json
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+Thumbs.db
