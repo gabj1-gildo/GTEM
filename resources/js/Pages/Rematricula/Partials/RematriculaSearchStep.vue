@@ -118,10 +118,10 @@ const handleSubmit = () => {
                     </div>
                 </div>
 
-                <!-- Formulário Enxuto de 2 Fatores -->
+                <!-- Formulário de Identificação Cadastral (duas informações cadastrais: CPF e Código Familiar) -->
                 <form @submit.prevent="handleSubmit" class="space-y-4 sm:space-y-5">
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
-                        <!-- Fator 1: CPF do Responsável -->
+                        <!-- Informação Cadastral 1: CPF do Responsável -->
                         <div class="space-y-1.5">
                             <label class="text-xs font-bold text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
                                 <CreditCard class="h-3.5 w-3.5 text-slate-500" />
@@ -138,7 +138,7 @@ const handleSubmit = () => {
                             <span class="text-[11px] text-slate-400">Pai, mãe ou responsável legal cadastrado</span>
                         </div>
 
-                        <!-- Fator 2: Código Familiar (GTEM-0000) -->
+                        <!-- Informação Cadastral 2: Código Familiar (GTEM-0000) -->
                         <div class="space-y-1.5">
                             <div class="flex items-center justify-between">
                                 <label class="text-xs font-bold text-slate-700 dark:text-slate-300 flex items-center gap-1.5">

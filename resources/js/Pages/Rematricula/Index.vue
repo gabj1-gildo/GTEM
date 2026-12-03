@@ -140,7 +140,7 @@ const handleNewRequest = () => {
 
                 <!-- ABA: Fluxo de Rematrícula Familiar -->
                 <template v-else>
-                    <!-- Passo 1: Busca e Identificação Segura (2 Fatores) -->
+                    <!-- Passo 1: Identificação Cadastral (CPF + Código Familiar) -->
                     <RematriculaSearchStep
                         v-if="currentStep === 1"
                         :loading="searchLoading"

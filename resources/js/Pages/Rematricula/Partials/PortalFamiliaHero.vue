@@ -27,7 +27,7 @@ defineEmits<{
 const stepTitle = computed(() => {
     switch (props.step) {
         case 1:
-            return 'Identificação Cadastral (2 Fatores)';
+            return 'Identificação Cadastral (CPF + Código Familiar)';
         case 2:
             return 'Dependentes, Escolas & Rotas';
         case 3:
