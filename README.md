@@ -117,4 +117,4 @@ O sistema substitui controles manuais descentralizados por fluxos transacionais 
 
 ## Licença
 
-Este projeto é software livre licenciado sob os termos da **GNU General Public License v3.0 (GPLv3)** (ou posterior). Consulte o arquivo [LICENSE](LICENSE) na raiz deste repositório para ler o texto integral oficial da licença.
+Este projeto é software livre licenciado sob os termos da **MIT License**. Consulte o arquivo [LICENSE](LICENSE) na raiz deste repositório para ler o texto integral oficial da licença.
